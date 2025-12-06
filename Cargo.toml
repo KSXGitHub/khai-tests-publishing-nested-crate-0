@@ -1,0 +1,11 @@
+[package]
+name = "khai-tests-publishing-nested-crate-0"
+description = "Please don't use this in production"
+version = "0.0.0"
+authors = ["khai96_ <hvksmr1996@gmail.com>"]
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+khai-tests-publishing-nested-crate-0-a.path = "a"
+khai-tests-publishing-nested-crate-0-b.path = "b"
